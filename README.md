@@ -5,6 +5,7 @@ Side Scrolling Platformer
 Created in Godot 4.6
 
 Credits
+
 Background Music:
 Manbo Nitōhei (まんぼう二等兵) @http://www.manbou2ndclass.net/p/index.html
 Source: https://www.youtube.com/watch?v=9EOavqZG6mA
