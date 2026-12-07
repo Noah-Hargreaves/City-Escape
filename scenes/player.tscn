@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://dds7rb7vc5tab"]
+
+[ext_resource type="Texture2D" uid="uid://qowfxesumsgd" path="res://assets/sprites/main_character/Punk_idle.png" id="1_3vyb7"]
+[ext_resource type="Script" uid="uid://m6bvi3dwe6d5" path="res://scripts/player.gd" id="1_g2els"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g2els"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qhqgy"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dqkch"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qlg0r"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tuyoq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g2els")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qhqgy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dqkch")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qlg0r")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fjrip"]
+size = Vector2(7, 29)
+
+[node name="Player" type="CharacterBody2D" unique_id=1139856269]
+scale = Vector2(2, 2)
+collision_layer = 2
+script = ExtResource("1_g2els")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1789229804]
+position = Vector2(10, -24)
+sprite_frames = SubResource("SpriteFrames_tuyoq")
+autoplay = "default"
+frame_progress = 0.11575276
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=943393653]
+position = Vector2(-1.5, -14.5)
+shape = SubResource("RectangleShape2D_fjrip")

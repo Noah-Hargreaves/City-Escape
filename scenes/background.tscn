@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://bfhdw7k3ykv2l"]
+
+[ext_resource type="Texture2D" uid="uid://dmgj0jt4kd3xj" path="res://assets/sprites/background/Sky.png" id="1_l5f8m"]
+[ext_resource type="Texture2D" uid="uid://d20wucm4ct4gr" path="res://assets/sprites/background/Buildings 4.png" id="3_8efq7"]
+[ext_resource type="Texture2D" uid="uid://dqysq1sb7drwe" path="res://assets/sprites/background/Buildings 3.png" id="4_da6cc"]
+[ext_resource type="Texture2D" uid="uid://dibvmp4i6x0oj" path="res://assets/sprites/background/Shade 3.png" id="5_b6e46"]
+[ext_resource type="Texture2D" uid="uid://bv60bv8s88x13" path="res://assets/sprites/background/Buildings 2.png" id="6_td6w2"]
+[ext_resource type="Texture2D" uid="uid://cet7lb4eghsft" path="res://assets/sprites/background/Shade 2.png" id="7_r2thq"]
+[ext_resource type="Texture2D" uid="uid://jvxwdwmedhlh" path="res://assets/sprites/background/Buildings 1.png" id="8_0470j"]
+
+[node name="Background" type="Node2D" unique_id=987699050]
+
+[node name="Sky" type="Parallax2D" parent="." unique_id=730492849]
+scale = Vector2(4.7, 4.7)
+scroll_scale = Vector2(0.05, 1)
+repeat_size = Vector2(245, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Sky" unique_id=1331623509]
+position = Vector2(122.5532, 68.93617)
+scale = Vector2(0.98042554, 0.8726097)
+texture = ExtResource("1_l5f8m")
+
+[node name="Buildings4" type="Parallax2D" parent="." unique_id=31087675]
+scale = Vector2(4.7, 4.7)
+scroll_scale = Vector2(0.1, 1)
+repeat_size = Vector2(245, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Buildings4" unique_id=1895700006]
+position = Vector2(122.55319, 68.93617)
+scale = Vector2(0.9804256, 0.87260973)
+texture = ExtResource("3_8efq7")
+
+[node name="Buildings3" type="Parallax2D" parent="." unique_id=1188388934]
+scale = Vector2(4.7, 4.7)
+scroll_scale = Vector2(0.3, 1)
+repeat_size = Vector2(245, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Buildings3" unique_id=414260227]
+position = Vector2(122.55319, 68.936165)
+scale = Vector2(0.9804256, 0.87260973)
+texture = ExtResource("4_da6cc")
+
+[node name="Shade2" type="Parallax2D" parent="." unique_id=410536264]
+scale = Vector2(4.7, 4.7)
+scroll_scale = Vector2(0.4, 1)
+repeat_size = Vector2(245, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Shade2" unique_id=195114578]
+position = Vector2(122.55319, 68.93617)
+scale = Vector2(0.98042554, 0.8726098)
+texture = ExtResource("7_r2thq")
+
+[node name="Buildings2" type="Parallax2D" parent="." unique_id=1802433668]
+scale = Vector2(4.7, 4.7)
+scroll_scale = Vector2(0.4, 1)
+repeat_size = Vector2(245, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Buildings2" unique_id=49865211]
+position = Vector2(122.55319, 68.93617)
+scale = Vector2(0.98042554, 0.8726098)
+texture = ExtResource("6_td6w2")
+
+[node name="shade3" type="Parallax2D" parent="." unique_id=1075234864]
+scale = Vector2(4.7, 4.7)
+scroll_scale = Vector2(0.5, 1)
+repeat_size = Vector2(245, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="shade3" unique_id=1645391990]
+position = Vector2(122.55319, 68.93617)
+scale = Vector2(0.98042554, 0.8726098)
+texture = ExtResource("5_b6e46")
+
+[node name="Buildings1" type="Parallax2D" parent="." unique_id=1424947783]
+scale = Vector2(4.7, 4.7)
+scroll_scale = Vector2(0.5, 1)
+repeat_size = Vector2(245, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Buildings1" unique_id=1002372645]
+position = Vector2(122.5532, 68.93617)
+scale = Vector2(0.9804255, 0.8726097)
+texture = ExtResource("8_0470j")

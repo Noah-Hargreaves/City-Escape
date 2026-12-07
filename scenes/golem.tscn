@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://dsodw423wetum"]
+
+[ext_resource type="Script" uid="uid://cebuacj2iw0ub" path="res://scripts/golem.gd" id="1_6fya6"]
+[ext_resource type="Texture2D" uid="uid://haxuyo1dwp5" path="res://assets/sprites/Golem.png" id="1_gnfrb"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6fya6"]
+atlas = ExtResource("1_gnfrb")
+region = Rect2(0, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w3tsi"]
+atlas = ExtResource("1_gnfrb")
+region = Rect2(100, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wpr87"]
+atlas = ExtResource("1_gnfrb")
+region = Rect2(200, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_22jjw"]
+atlas = ExtResource("1_gnfrb")
+region = Rect2(300, 0, 100, 100)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nbfyy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6fya6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w3tsi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wpr87")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_22jjw")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gnfrb"]
+radius = 61.204575
+
+[node name="Golem" type="CharacterBody2D" unique_id=2122991611]
+script = ExtResource("1_6fya6")
+
+[node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=838973994]
+position = Vector2(2, -60)
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_nbfyy")
+autoplay = "default"
+frame_progress = 0.1232538
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1699571207]
+position = Vector2(-1, -68)
+shape = SubResource("CircleShape2D_gnfrb")
