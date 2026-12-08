@@ -40,18 +40,18 @@ animations = [{
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_gnfrb"]
-radius = 61.204575
+radius = 41.04875
 
 [node name="Golem" type="CharacterBody2D" unique_id=2122991611]
 script = ExtResource("1_6fya6")
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=838973994]
-position = Vector2(2, -60)
-scale = Vector2(3, 3)
+position = Vector2(2, -43)
+scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_nbfyy")
 autoplay = "default"
 frame_progress = 0.1232538
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1699571207]
-position = Vector2(-1, -68)
+position = Vector2(1, -47)
 shape = SubResource("CircleShape2D_gnfrb")
