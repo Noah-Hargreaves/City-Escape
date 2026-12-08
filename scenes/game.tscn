@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://bfhdw7k3ykv2l" path="res://scenes/background.tscn" id="4_lbhrr"]
 [ext_resource type="AudioStream" uid="uid://cq1mbqrf3nwxm" path="res://assets/Sounds/Background_Music.mp3" id="5_iywne"]
 [ext_resource type="Script" uid="uid://smfkqi46u3li" path="res://scripts/death.gd" id="7_u5sy4"]
+[ext_resource type="PackedScene" uid="uid://cleb38xhoipg0" path="res://scenes/end_zone.tscn" id="8_gee14"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_p57ef"]
 normal = Vector2(1, 0)
@@ -205,6 +206,9 @@ tile_size = Vector2i(48, 48)
 physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_u5sy4")
 
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_0tnpc"]
+normal = Vector2(-1, 0)
+
 [node name="Game" type="Node2D" unique_id=456338267]
 
 [node name="Background" parent="." unique_id=987699050 instance=ExtResource("4_lbhrr")]
@@ -256,5 +260,12 @@ script = ExtResource("7_u5sy4")
 position = Vector2(253, 648)
 tile_map_data = PackedByteArray("AAAQAP//AAAEAAUAAAARAP//AAAEAAUAAAASAP//AAAEAAUAAAATAP//AAAEAAUAAAAUAP//AAAEAAUAAAAVAP//AAAEAAUAAAAWAP//AAAEAAUAAAAXAP//AAAEAAUAAAAYAP//AAAEAAUAAAAZAP//AAAEAAUAAAAaAP//AAAEAAUAAAAbAP//AAAEAAUAAAAcAP//AAAEAAUAAAAdAP//AAAEAAUAAAAeAP//AAAEAAUAAAAfAP//AAAEAAUAAAAgAP//AAAEAAUAAAAhAP//AAAEAAUAAAAiAP//AAAEAAUAAAAjAP//AAAEAAUAAAAkAP//AAAEAAUAAAAlAP//AAAEAAUAAAAmAP//AAAEAAUAAAAnAP//AAAEAAUAAAAjAP7/AAAEAAUAAAAjAP3/AAAEAAUAAAAkAP3/AAAEAAUAAAAlAP3/AAAEAAUAAAAmAP3/AAAEAAUAAAAnAP3/AAAEAAUAAAAoAP3/AAAEAAUAAAApAP3/AAAEAAUAAAApAP7/AAAEAAUAAAAoAP7/AAAEAAUAAAAnAP7/AAAEAAUAAAAmAP7/AAAEAAUAAAAlAP7/AAAEAAUAAAAkAP7/AAAEAAUAAAA=")
 tile_set = SubResource("TileSet_gee14")
+
+[node name="EndZone" parent="." unique_id=2075916600 instance=ExtResource("8_gee14")]
+position = Vector2(3190, 385)
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="EndZone" unique_id=1157546507]
+shape = SubResource("WorldBoundaryShape2D_0tnpc")
 
 [connection signal="Player_Entered" from="ActivePlayZone/Killzone" to="DeathHandler" method="_on_killzone_player_entered"]

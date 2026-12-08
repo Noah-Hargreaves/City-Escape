@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://lihs6g54a7w0"]
+
+[ext_resource type="PackedScene" uid="uid://bfhdw7k3ykv2l" path="res://scenes/background.tscn" id="1_245uw"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_elkk4"]
+font_size = 64
+font_color = Color(0, 0.9636584, 0.35833013, 1)
+
+[node name="EndState" type="Node2D" unique_id=484810312]
+
+[node name="Background" parent="." unique_id=987699050 instance=ExtResource("1_245uw")]
+
+[node name="Label" type="Label" parent="." unique_id=271159740]
+offset_left = 393.0
+offset_top = 263.0
+offset_right = 780.0
+offset_bottom = 382.0
+text = "You Escaped"
+label_settings = SubResource("LabelSettings_elkk4")
