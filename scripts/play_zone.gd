@@ -2,11 +2,14 @@ extends Node2D
 
 const SPEED = 700
 
+var time_end = false
+
 @onready var player: CharacterBody2D = %Player
+@onready var timer: Timer = $Timer
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	timer.start()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
@@ -14,6 +17,8 @@ func _process(_delta: float) -> void:
 
 # Called every physics tick
 func _physics_process(delta: float) -> void:
-	position.x += delta * SPEED
-	
-	
+	if time_end:
+		position.x += delta * SPEED
+
+func _on_timer_timeout() -> void:
+	time_end = true

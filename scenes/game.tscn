@@ -209,6 +209,9 @@ sources/0 = SubResource("TileSetAtlasSource_u5sy4")
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_0tnpc"]
 normal = Vector2(-1, 0)
 
+[sub_resource type="LabelSettings" id="LabelSettings_gee14"]
+font_size = 32
+
 [node name="Game" type="Node2D" unique_id=456338267]
 
 [node name="Background" parent="." unique_id=987699050 instance=ExtResource("4_lbhrr")]
@@ -233,6 +236,10 @@ position = Vector2(-100, -2)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ActivePlayZone/Killzone" unique_id=1894397016]
 shape = SubResource("WorldBoundaryShape2D_p57ef")
+
+[node name="Timer" type="Timer" parent="ActivePlayZone" unique_id=385474368]
+wait_time = 6.0
+one_shot = true
 
 [node name="Boundary" type="Node2D" parent="." unique_id=1144403464]
 
@@ -268,4 +275,17 @@ collision_mask = 2
 [node name="CollisionShape2D" type="CollisionShape2D" parent="EndZone" unique_id=1157546507]
 shape = SubResource("WorldBoundaryShape2D_0tnpc")
 
+[node name="Label" type="Label" parent="." unique_id=296546227]
+offset_left = 245.0
+offset_top = 264.0
+offset_right = 527.0
+offset_bottom = 501.0
+text = "The City is in ruins
+You must ESCAPE!
+
+Don't Fall Behind
+"
+label_settings = SubResource("LabelSettings_gee14")
+
 [connection signal="Player_Entered" from="ActivePlayZone/Killzone" to="DeathHandler" method="_on_killzone_player_entered"]
+[connection signal="timeout" from="ActivePlayZone/Timer" to="ActivePlayZone" method="_on_timer_timeout"]
