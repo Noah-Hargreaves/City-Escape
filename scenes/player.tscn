@@ -182,7 +182,7 @@ position = Vector2(0.5, -24)
 sprite_frames = SubResource("SpriteFrames_tuyoq")
 animation = &"Double Jump"
 autoplay = "Idle"
-frame_progress = 0.097224295
+frame_progress = 0.40592104
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=943393653]
 position = Vector2(0, -14.5)

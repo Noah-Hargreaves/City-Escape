@@ -8,6 +8,7 @@
 [ext_resource type="AudioStream" uid="uid://cq1mbqrf3nwxm" path="res://assets/Sounds/Background_Music.mp3" id="5_iywne"]
 [ext_resource type="Script" uid="uid://smfkqi46u3li" path="res://scripts/death.gd" id="7_u5sy4"]
 [ext_resource type="PackedScene" uid="uid://cleb38xhoipg0" path="res://scenes/end_zone.tscn" id="8_gee14"]
+[ext_resource type="PackedScene" uid="uid://b6dmmnixxt6k0" path="res://scenes/attack.tscn" id="9_0tnpc"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_p57ef"]
 normal = Vector2(1, 0)
@@ -298,6 +299,9 @@ You must ESCAPE!
 Don't Fall Behind
 "
 label_settings = SubResource("LabelSettings_gee14")
+
+[node name="Attack" parent="." unique_id=1716184020 instance=ExtResource("9_0tnpc")]
+scale = Vector2(2, 2)
 
 [connection signal="Player_Entered" from="ActivePlayZone/Killzone" to="DeathHandler" method="_on_killzone_player_entered"]
 [connection signal="timeout" from="ActivePlayZone/Timer" to="ActivePlayZone" method="_on_timer_timeout"]

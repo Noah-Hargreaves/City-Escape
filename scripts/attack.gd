@@ -1,0 +1,24 @@
+extends Area2D
+
+@onready var collision: CollisionShape2D = $CollisionShape2D
+@onready var player: CharacterBody2D = %"Player"
+var attacking = false
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	if attacking and collision.shape.radius <= 400:
+		collision.shape.radius += delta * 800
+		queue_redraw()
+	elif Input.is_action_just_pressed("Attack"):
+		attacking = true
+		position = player.position
+		collision.set_deferred("disabled", false)
+	elif attacking:
+		collision.set_deferred("disabled", true)
+		collision.shape.radius = 0
+		attacking = false
+		queue_redraw()
+	
+func _draw():
+	if attacking:
+		draw_arc(Vector2.ZERO, collision.shape.radius, 0, TAU, 64, "FIREBRICK", 10)
