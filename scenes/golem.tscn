@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cebuacj2iw0ub" path="res://scripts/golem.gd" id="1_6fya6"]
 [ext_resource type="Texture2D" uid="uid://haxuyo1dwp5" path="res://assets/sprites/Golem.png" id="1_gnfrb"]
+[ext_resource type="PackedScene" uid="uid://bxm3032wq8bgo" path="res://scenes/killzone.tscn" id="3_w3tsi"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6fya6"]
 atlas = ExtResource("1_gnfrb")
@@ -52,6 +53,8 @@ sprite_frames = SubResource("SpriteFrames_nbfyy")
 autoplay = "default"
 frame_progress = 0.1232538
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1699571207]
+[node name="Killzone" parent="." unique_id=2023610978 instance=ExtResource("3_w3tsi")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=1699571207]
 position = Vector2(1, -47)
 shape = SubResource("CircleShape2D_gnfrb")

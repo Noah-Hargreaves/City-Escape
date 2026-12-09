@@ -6,9 +6,9 @@
 [ext_resource type="PackedScene" uid="uid://bxm3032wq8bgo" path="res://scenes/killzone.tscn" id="3_lnu2h"]
 [ext_resource type="PackedScene" uid="uid://bfhdw7k3ykv2l" path="res://scenes/background.tscn" id="4_lbhrr"]
 [ext_resource type="AudioStream" uid="uid://cq1mbqrf3nwxm" path="res://assets/Sounds/Background_Music.mp3" id="5_iywne"]
-[ext_resource type="Script" uid="uid://smfkqi46u3li" path="res://scripts/death.gd" id="7_u5sy4"]
 [ext_resource type="PackedScene" uid="uid://cleb38xhoipg0" path="res://scenes/end_zone.tscn" id="8_gee14"]
 [ext_resource type="PackedScene" uid="uid://b6dmmnixxt6k0" path="res://scenes/attack.tscn" id="9_0tnpc"]
+[ext_resource type="PackedScene" uid="uid://dsodw423wetum" path="res://scenes/golem.tscn" id="10_vtaks"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_p57ef"]
 normal = Vector2(1, 0)
@@ -239,10 +239,10 @@ zoom = Vector2(1.5, 1.5)
 limit_top = 0
 limit_bottom = 648
 
-[node name="Killzone" parent="ActivePlayZone" unique_id=2023610978 instance=ExtResource("3_lnu2h")]
+[node name="PlayZoneKill" parent="ActivePlayZone" unique_id=2023610978 instance=ExtResource("3_lnu2h")]
 position = Vector2(-100, -2)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="ActivePlayZone/Killzone" unique_id=1894397016]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ActivePlayZone/PlayZoneKill" unique_id=1894397016]
 shape = SubResource("WorldBoundaryShape2D_p57ef")
 
 [node name="Timer" type="Timer" parent="ActivePlayZone" unique_id=385474368]
@@ -267,9 +267,6 @@ shape = SubResource("WorldBoundaryShape2D_uwrxv")
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1921416719]
 stream = ExtResource("5_iywne")
 autoplay = true
-
-[node name="DeathHandler" type="Node" parent="." unique_id=1257084516]
-script = ExtResource("7_u5sy4")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=590884991]
 position = Vector2(253, 648)
@@ -303,5 +300,7 @@ label_settings = SubResource("LabelSettings_gee14")
 [node name="Attack" parent="." unique_id=1716184020 instance=ExtResource("9_0tnpc")]
 scale = Vector2(2, 2)
 
-[connection signal="Player_Entered" from="ActivePlayZone/Killzone" to="DeathHandler" method="_on_killzone_player_entered"]
+[node name="Golem" parent="." unique_id=2122991611 instance=ExtResource("10_vtaks")]
+position = Vector2(590, 564)
+
 [connection signal="timeout" from="ActivePlayZone/Timer" to="ActivePlayZone" method="_on_timer_timeout"]
