@@ -14,6 +14,10 @@
 normal = Vector2(1, 0)
 distance = 2.0
 
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_vtaks"]
+normal = Vector2(-1, 0)
+distance = -673.0
+
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_lbhrr"]
 normal = Vector2(0, 1)
 
@@ -228,7 +232,7 @@ font_size = 34
 
 [node name="Background" parent="." unique_id=987699050 instance=ExtResource("4_lbhrr")]
 
-[node name="ActivePlayZone" type="Node2D" parent="." unique_id=390540802]
+[node name="ActivePlayZone" type="StaticBody2D" parent="." unique_id=1337931754]
 position = Vector2(95, 648)
 script = ExtResource("2_p57ef")
 
@@ -248,6 +252,9 @@ shape = SubResource("WorldBoundaryShape2D_p57ef")
 [node name="Timer" type="Timer" parent="ActivePlayZone" unique_id=385474368]
 wait_time = 6.5
 one_shot = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ActivePlayZone" unique_id=481585813]
+shape = SubResource("WorldBoundaryShape2D_vtaks")
 
 [node name="Boundary" type="Node2D" parent="." unique_id=1144403464]
 
