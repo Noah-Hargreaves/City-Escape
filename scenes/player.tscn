@@ -170,7 +170,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_fjrip"]
-size = Vector2(7, 29)
+size = Vector2(12.5, 29)
 
 [node name="Player" type="CharacterBody2D" unique_id=1139856269]
 scale = Vector2(2, 2)
@@ -180,10 +180,9 @@ script = ExtResource("1_g2els")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1789229804]
 position = Vector2(0.5, -24)
 sprite_frames = SubResource("SpriteFrames_tuyoq")
-animation = &"Double Jump"
+animation = &"Idle"
 autoplay = "Idle"
-frame_progress = 0.40592104
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=943393653]
-position = Vector2(0, -14.5)
+position = Vector2(2.75, -14.5)
 shape = SubResource("RectangleShape2D_fjrip")

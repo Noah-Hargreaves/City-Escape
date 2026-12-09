@@ -4,6 +4,8 @@ extends Area2D
 @onready var player: CharacterBody2D = %"Player"
 var attacking = false
 
+
+
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	if attacking and collision.shape.radius <= 400:
@@ -22,3 +24,6 @@ func _process(delta: float) -> void:
 func _draw():
 	if attacking:
 		draw_arc(Vector2.ZERO, collision.shape.radius, 0, TAU, 64, "FIREBRICK", 10)
+
+func _on_body_entered(body: Node2D) -> void:
+	body.queue_free()

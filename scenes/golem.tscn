@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://dsodw423wetum"]
 
-[ext_resource type="Script" uid="uid://cebuacj2iw0ub" path="res://scripts/golem.gd" id="1_6fya6"]
 [ext_resource type="Texture2D" uid="uid://haxuyo1dwp5" path="res://assets/sprites/Golem.png" id="1_gnfrb"]
 [ext_resource type="PackedScene" uid="uid://bxm3032wq8bgo" path="res://scenes/killzone.tscn" id="3_w3tsi"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_w3tsi"]
+radius = 41.109608
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6fya6"]
 atlas = ExtResource("1_gnfrb")
@@ -43,18 +45,24 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_gnfrb"]
 radius = 41.04875
 
-[node name="Golem" type="CharacterBody2D" unique_id=2122991611]
-script = ExtResource("1_6fya6")
+[node name="Golem" type="StaticBody2D" unique_id=2042071506]
+collision_layer = 4
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=315185436]
+position = Vector2(0, -47)
+shape = SubResource("CircleShape2D_w3tsi")
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=838973994]
 position = Vector2(2, -43)
 scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_nbfyy")
 autoplay = "default"
-frame_progress = 0.1232538
+frame_progress = 0.008801305
 
 [node name="Killzone" parent="." unique_id=2023610978 instance=ExtResource("3_w3tsi")]
+collision_layer = 0
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=1699571207]
+[node name="KillShape" type="CollisionShape2D" parent="Killzone" unique_id=1699571207]
 position = Vector2(1, -47)
 shape = SubResource("CircleShape2D_gnfrb")
