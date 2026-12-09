@@ -15,6 +15,10 @@ run/main_scene="uid://bf2b3b77vyv5u"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[audio]
+
+driver/enable_input=true
+
 [display]
 
 window/size/window_width_override=1920

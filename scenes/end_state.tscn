@@ -11,9 +11,11 @@ font_color = Color(0, 0.9636584, 0.35833013, 1)
 [node name="Background" parent="." unique_id=987699050 instance=ExtResource("1_245uw")]
 
 [node name="Label" type="Label" parent="." unique_id=271159740]
-offset_left = 393.0
-offset_top = 263.0
-offset_right = 780.0
-offset_bottom = 382.0
-text = "You Escaped"
+offset_left = 392.0
+offset_top = 231.0
+offset_right = 806.0
+offset_bottom = 410.0
+text = "You Escaped
+Well Done!"
 label_settings = SubResource("LabelSettings_elkk4")
+horizontal_alignment = 1
