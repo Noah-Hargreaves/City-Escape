@@ -344,9 +344,11 @@ position = Vector2(696, 313)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1921416719]
 stream = ExtResource("5_iywne")
+volume_db = -27.147
 autoplay = true
 
 [node name="Microphone" parent="." unique_id=1659289346 instance=ExtResource("10_kvpfn")]
+unique_name_in_owner = true
 offset_left = 553.0
 offset_top = 400.0
 offset_right = 553.0

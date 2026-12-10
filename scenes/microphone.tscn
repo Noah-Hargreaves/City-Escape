@@ -17,6 +17,6 @@ bus = &"MicAudio"
 layout_mode = 0
 offset_right = 44.0
 offset_bottom = 24.0
-text = "Mic"
+text = "Mic Mode"
 
 [connection signal="toggled" from="CheckButton" to="." method="_on_check_button_toggled"]
