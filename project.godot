@@ -19,6 +19,10 @@ config/icon="res://icon.svg"
 
 driver/enable_input=true
 
+[autoload]
+
+GameState="*uid://bnifqjwl6wim8"
+
 [display]
 
 window/size/window_width_override=1920

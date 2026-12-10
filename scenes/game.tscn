@@ -279,7 +279,7 @@ offset_bottom = 495.0
 text = "Move: A and D
 Jump: W or SPACE
 Double Jump: Jump In Air
-Attack: J
+Attack: J or 
 "
 label_settings = SubResource("LabelSettings_gee14")
 
@@ -337,16 +337,19 @@ unique_name_in_owner = true
 position = Vector2(95, 648)
 
 [node name="Golem" parent="." unique_id=2122991611 instance=ExtResource("10_vtaks")]
-position = Vector2(672, 559)
+position = Vector2(222, 587)
+
+[node name="Golem2" parent="." unique_id=2042071506 instance=ExtResource("10_vtaks")]
+position = Vector2(696, 313)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1921416719]
 stream = ExtResource("5_iywne")
 autoplay = true
 
 [node name="Microphone" parent="." unique_id=1659289346 instance=ExtResource("10_kvpfn")]
-offset_left = 1.0
-offset_top = 215.0
-offset_right = 1.0
-offset_bottom = 215.0
+offset_left = 553.0
+offset_top = 400.0
+offset_right = 553.0
+offset_bottom = 400.0
 
 [connection signal="timeout" from="ActivePlayZone/Timer" to="ActivePlayZone" method="_on_timer_timeout"]
