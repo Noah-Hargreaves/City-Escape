@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://mpn20yebysnr"]
+
+[ext_resource type="Script" uid="uid://crsifbxv7kpc2" path="res://scripts/microphone.gd" id="1_mq7fj"]
+
+[sub_resource type="AudioStreamMicrophone" id="AudioStreamMicrophone_mq7fj"]
+
+[node name="Microphone" type="Control" unique_id=1659289346]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_mq7fj")
+
+[node name="MicAudio" type="AudioStreamPlayer2D" parent="." unique_id=120449466]
+stream = SubResource("AudioStreamMicrophone_mq7fj")
+bus = &"MicAudio"
+
+[node name="CheckButton" type="CheckButton" parent="." unique_id=1378931339]
+layout_mode = 0
+offset_right = 44.0
+offset_bottom = 24.0
+text = "Mic"
+
+[connection signal="toggled" from="CheckButton" to="." method="_on_check_button_toggled"]

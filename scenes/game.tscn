@@ -8,6 +8,7 @@
 [ext_resource type="AudioStream" uid="uid://cq1mbqrf3nwxm" path="res://assets/Sounds/Background_Music.mp3" id="5_iywne"]
 [ext_resource type="PackedScene" uid="uid://cleb38xhoipg0" path="res://scenes/end_zone.tscn" id="8_gee14"]
 [ext_resource type="PackedScene" uid="uid://b6dmmnixxt6k0" path="res://scenes/attack.tscn" id="9_0tnpc"]
+[ext_resource type="PackedScene" uid="uid://mpn20yebysnr" path="res://scenes/microphone.tscn" id="10_kvpfn"]
 [ext_resource type="PackedScene" uid="uid://dsodw423wetum" path="res://scenes/golem.tscn" id="10_vtaks"]
 
 [sub_resource type="TileMapPattern" id="TileMapPattern_0tnpc"]
@@ -341,5 +342,11 @@ position = Vector2(672, 559)
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1921416719]
 stream = ExtResource("5_iywne")
 autoplay = true
+
+[node name="Microphone" parent="." unique_id=1659289346 instance=ExtResource("10_kvpfn")]
+offset_left = 1.0
+offset_top = 215.0
+offset_right = 1.0
+offset_bottom = 215.0
 
 [connection signal="timeout" from="ActivePlayZone/Timer" to="ActivePlayZone" method="_on_timer_timeout"]
