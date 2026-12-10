@@ -8,13 +8,14 @@ var attacking = false
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	print(microphone.volume)
 	if GameState.mic:
-		if -18 < microphone.volume and microphone.volume < -3:
+		var volume = microphone.volume
+		if -18 < volume and volume < -3:
 			attacking = true
 			collision.set_deferred("disabled", false)
 			position = player.position
-			collision.shape.radius = 400 * (1 - (microphone.volume/-15))
+			print(400 * (1 - ((volume + 3)/-15)))
+			collision.shape.radius = 400 * (1 - ((volume + 3)/-15))
 			queue_redraw()
 		elif attacking:
 			attacking = false

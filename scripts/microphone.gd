@@ -17,7 +17,6 @@ func _physics_process(delta: float):
 	#loads current mic output volume, in db
 	if mic_audio.playing:
 		volume = AudioServer.get_bus_peak_volume_left_db(idx, 0)
-		print(volume)
 
 func _on_check_button_toggled(toggled_on: bool) -> void:
 	if toggled_on:
