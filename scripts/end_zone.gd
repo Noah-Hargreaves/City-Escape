@@ -1,15 +1,5 @@
 extends Area2D
 
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
-
-
-func _on_body_entered(body: Node2D) -> void:
-	print("You Escaped")
+func _on_body_entered(_body: Node2D) -> void:
+	#go to end screen
 	get_tree().call_deferred("change_scene_to_file", "res://scenes/end_state.tscn")

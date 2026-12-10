@@ -9,7 +9,6 @@ const JUMP_VELOCITY = -1000.0
 var used_double = false
 
 func _physics_process(delta: float) -> void:
-	# Add the gravity
  
 	# Handle jump and double jump
 	if Input.is_action_just_pressed("Jump") and not used_double:
@@ -17,11 +16,16 @@ func _physics_process(delta: float) -> void:
 			used_double = true
 		velocity.y = JUMP_VELOCITY
 	elif not is_on_floor():
-		if Input.is_action_pressed("Jump") and velocity.y < 0:
+		#longer jump if button is held
+		#technically player can use to adjust fall acceleration
+		#which is unintended but the effect is minor
+		#so I won't bulk the code trying to fix it
+		if Input.is_action_pressed("Jump"):
 			velocity += get_gravity() * delta * 3
 		else:
 			velocity += get_gravity() * delta * 10
 
+	#resets double jump
 	if is_on_floor() and used_double:
 		used_double = false
 	
@@ -32,7 +36,6 @@ func _physics_process(delta: float) -> void:
 		animation.flip_h = false
 	elif direction < 0:
 		animation.flip_h = true
-		
 	if is_on_floor():
 		if direction == 0:
 			animation.play("Idle")

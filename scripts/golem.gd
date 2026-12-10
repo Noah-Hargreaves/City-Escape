@@ -9,7 +9,8 @@ func _ready() -> void:
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
+	#changes to charged state when player is nearby
 	var distance = position.distance_to(player.position)
 	if distance <= 400:
 		animation.play("Charged")
