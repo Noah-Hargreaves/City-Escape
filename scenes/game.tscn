@@ -316,7 +316,7 @@ position = Vector2(-100, -2)
 shape = SubResource("WorldBoundaryShape2D_p57ef")
 
 [node name="Timer" type="Timer" parent="ActivePlayZone" unique_id=385474368]
-wait_time = 6.5
+wait_time = 6.300000000000001
 one_shot = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="ActivePlayZone" unique_id=481585813]
@@ -343,6 +343,7 @@ position = Vector2(222, 587)
 position = Vector2(696, 313)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1921416719]
+unique_name_in_owner = true
 stream = ExtResource("5_iywne")
 volume_db = -27.147
 autoplay = true
@@ -355,3 +356,4 @@ offset_right = 553.0
 offset_bottom = 400.0
 
 [connection signal="timeout" from="ActivePlayZone/Timer" to="ActivePlayZone" method="_on_timer_timeout"]
+[connection signal="ready" from="AudioStreamPlayer" to="ActivePlayZone" method="_on_audio_stream_player_ready"]
