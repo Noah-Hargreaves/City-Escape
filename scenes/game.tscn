@@ -226,7 +226,7 @@ normal = Vector2(-1, 0)
 distance = -2.0
 
 [sub_resource type="LabelSettings" id="LabelSettings_gee14"]
-font_size = 34
+font_size = 32
 
 [node name="Game" type="Node2D" unique_id=456338267]
 
@@ -293,14 +293,27 @@ shape = SubResource("WorldBoundaryShape2D_0tnpc")
 
 [node name="StartMessage" type="Label" parent="." unique_id=296546227]
 texture_filter = 1
-offset_left = 235.0
-offset_top = 284.0
-offset_right = 526.0
-offset_bottom = 526.0
+offset_left = 39.0
+offset_top = 246.0
+offset_right = 339.0
+offset_bottom = 493.0
 text = "The City is in ruins
 You must ESCAPE!
 
 Don't Fall Behind
+"
+label_settings = SubResource("LabelSettings_gee14")
+
+[node name="Controls" type="Label" parent="." unique_id=2032363972]
+texture_filter = 1
+offset_left = 372.0
+offset_top = 248.0
+offset_right = 784.0
+offset_bottom = 495.0
+text = "Move: A and D
+Jump: W or SPACE
+Double Jump: Jump In Air
+Attack: J
 "
 label_settings = SubResource("LabelSettings_gee14")
 
