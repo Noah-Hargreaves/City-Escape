@@ -321,6 +321,6 @@ label_settings = SubResource("LabelSettings_gee14")
 scale = Vector2(2, 2)
 
 [node name="Golem" parent="." unique_id=2122991611 instance=ExtResource("10_vtaks")]
-position = Vector2(351, 582)
+position = Vector2(672, 559)
 
 [connection signal="timeout" from="ActivePlayZone/Timer" to="ActivePlayZone" method="_on_timer_timeout"]

@@ -1,10 +1,43 @@
 [gd_scene format=3 uid="uid://dsodw423wetum"]
 
 [ext_resource type="Texture2D" uid="uid://haxuyo1dwp5" path="res://assets/sprites/Golem.png" id="1_gnfrb"]
+[ext_resource type="Script" uid="uid://c8sjkss70wj8e" path="res://scripts/golem.gd" id="1_w3tsi"]
 [ext_resource type="PackedScene" uid="uid://bxm3032wq8bgo" path="res://scenes/killzone.tscn" id="3_w3tsi"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_w3tsi"]
 radius = 41.109608
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bko2c"]
+atlas = ExtResource("1_gnfrb")
+region = Rect2(0, 100, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u0guc"]
+atlas = ExtResource("1_gnfrb")
+region = Rect2(100, 100, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fxrhl"]
+atlas = ExtResource("1_gnfrb")
+region = Rect2(200, 100, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rk64f"]
+atlas = ExtResource("1_gnfrb")
+region = Rect2(300, 100, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kmjjh"]
+atlas = ExtResource("1_gnfrb")
+region = Rect2(400, 100, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lfkcr"]
+atlas = ExtResource("1_gnfrb")
+region = Rect2(500, 100, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vl4ji"]
+atlas = ExtResource("1_gnfrb")
+region = Rect2(600, 100, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hayyu"]
+atlas = ExtResource("1_gnfrb")
+region = Rect2(700, 100, 100, 100)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6fya6"]
 atlas = ExtResource("1_gnfrb")
@@ -24,6 +57,35 @@ region = Rect2(300, 0, 100, 100)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_nbfyy"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bko2c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u0guc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fxrhl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rk64f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kmjjh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lfkcr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vl4ji")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hayyu")
+}],
+"loop": true,
+"name": &"Charged",
+"speed": 6.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_6fya6")
@@ -48,6 +110,7 @@ radius = 41.04875
 [node name="Golem" type="StaticBody2D" unique_id=2042071506]
 collision_layer = 4
 collision_mask = 4
+script = ExtResource("1_w3tsi")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=315185436]
 position = Vector2(0, -47)
@@ -58,7 +121,8 @@ position = Vector2(2, -43)
 scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_nbfyy")
 autoplay = "default"
-frame_progress = 0.008801305
+frame_progress = 0.6239587
+flip_h = true
 
 [node name="Killzone" parent="." unique_id=2023610978 instance=ExtResource("3_w3tsi")]
 collision_layer = 0
