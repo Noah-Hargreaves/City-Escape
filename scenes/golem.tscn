@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bxm3032wq8bgo" path="res://scenes/killzone.tscn" id="3_w3tsi"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_w3tsi"]
-radius = 41.109608
+radius = 51.0392
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_bko2c"]
 atlas = ExtResource("1_gnfrb")
@@ -113,7 +113,7 @@ collision_mask = 4
 script = ExtResource("1_w3tsi")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=315185436]
-position = Vector2(0, -47)
+position = Vector2(4, -45)
 shape = SubResource("CircleShape2D_w3tsi")
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=838973994]
