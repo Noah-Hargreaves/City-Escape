@@ -4,14 +4,11 @@ extends Control
 
 var idx: int
 var volume = -200
-var effect: AudioEffectCapture
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	#fetches last state of mic and grabs the audio bus for the mic
 	mic_audio = $AudioStreamMic
 	idx = AudioServer.get_bus_index("MicAudio")
-	effect = AudioServer.get_bus_effect(idx, 0)
 	GameState.mic = false
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

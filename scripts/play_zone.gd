@@ -14,6 +14,7 @@ func _process(_delta: float) -> void:
 
 # Called every physics tick
 func _physics_process(delta: float) -> void:
+	#moves camera at a constant speed
 	if time_end:
 		position.x += delta * SPEED
 

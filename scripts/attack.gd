@@ -5,24 +5,24 @@ extends Area2D
 @onready var player: CharacterBody2D = %"Player"
 var attacking = false
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	if GameState.mic:
 		var volume = microphone.volume
+		#creates attack radius proportional to decibel volume
 		if -20 < volume and volume < 0:
 			attacking = true
 			collision.set_deferred("disabled", false)
 			position = player.position
 			collision.shape.radius = 200 * (1 - ((volume)/-20))
 			queue_redraw()
+		#makes sure attack disappears when no volume
 		elif attacking:
 			attacking = false
 			collision.shape.radius = 0
 			collision.set_deferred("disabled", true)
 			queue_redraw()
 	else:
-		#loop for when attacking
+		#attack is a circle which widens out to a max radius
 		if attacking and collision.shape.radius <= 150:
 			collision.shape.radius += delta * 800
 			queue_redraw()
