@@ -26,5 +26,5 @@ Tileset:
 everlywritesgames @https://everlywritesgames.itch.io/
 source: https://everlywritesgames.itch.io/retro-cyberpunk-streets-tileset
 
-Game Development:
+Game Development and Sound Effects:
 Noah Hargreaves @https://github.com/Noah-Hargreaves
