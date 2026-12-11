@@ -10,11 +10,11 @@ var attacking = false
 func _process(delta: float) -> void:
 	if GameState.mic:
 		var volume = microphone.volume
-		if -18 < volume and volume < -3:
+		if -20 < volume and volume < 0:
 			attacking = true
 			collision.set_deferred("disabled", false)
 			position = player.position
-			collision.shape.radius = 200 * (1 - ((volume + 3)/-15))
+			collision.shape.radius = 200 * (1 - ((volume)/-20))
 			queue_redraw()
 		elif attacking:
 			attacking = false
@@ -23,7 +23,7 @@ func _process(delta: float) -> void:
 			queue_redraw()
 	else:
 		#loop for when attacking
-		if attacking and collision.shape.radius <= 100:
+		if attacking and collision.shape.radius <= 150:
 			collision.shape.radius += delta * 800
 			queue_redraw()
 		#starts attack on button press from player's current location
